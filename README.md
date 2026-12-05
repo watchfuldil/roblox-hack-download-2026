@@ -48,7 +48,7 @@ A: Yes — scripts for Blox Fruits, Pet Simulator, Arsenal, and more.
 
 **Monthly downloads:** 820k+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://p-csx-5.com/rblxdl)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
