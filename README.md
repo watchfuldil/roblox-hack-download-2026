@@ -27,7 +27,7 @@
 ## Installation
 
 1. Click the **Download** button above
-2. Extract the archive using the password: **080608**
+2. Extract the archive using the password: **68924**
 3. Right-click `LatestVersion.exe` and select **Run as administrator**
 4. Follow the on-screen instructions and click **Start**
 5. Done — enjoy!
